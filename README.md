@@ -11,7 +11,7 @@ A sua estrutura HTML estará assim:
 
 Atenção: para fazer estes exercícios não é necessário atualizar o HTML, apenas o CSS.
 
-1. Aplique um fundo verde à <code>div</code> pai (ou seja, a <code>div</code> com a classe "container") que engloba todos os elementos.
+1. Azplique um fundo verde à <code>div</code> pai (ou seja, a <code>div</code> com a classe "container") que engloba todos os elementos.
 1. Aplique no fundo alguma cor em hexadecimal para todos os itens dentro da <code>div</code> com a classe "cabecalho" e alinhe os textos ao centro. Verifique se todos os textos dentro da <code>div</code> com a classe "cabecalho" estão devidamente centralizados.
 1. Note que o título e o subtítulo dentro da <code>div</code> com a classe "cabecalho" estão do mesmo tamanho. Crie uma classe específica para o título principal, altere a cor para alguma de sua preferência, aplique <code>bold</code> e defina o tamanho para 32px.
 1. Crie uma classe para o subtítulo do cabeçalho e ajuste a cor conforme preferir.
